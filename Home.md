@@ -18,4 +18,4 @@ Explore the other pages in this wiki to learn more about TAS-GUI's architecture,
 
 ### Quick Links
 
-https://www.therocketlaunchers.org/
+Learn more about our organization, [The Rocket Launchers](https://www.therocketlaunchers.org/), and our mission.
